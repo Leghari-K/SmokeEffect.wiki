@@ -77,30 +77,25 @@ To test the smoke effect a TButton is created that simply calls the enableSmokeE
 
 If the activate/deactivate approach is used to test this functionality, we can still make the TButton to fire the **Deactivate()** event of the main TForm on the button’s **OnClick()** event. The Deactivate() event as shown above calls the **enableSmokeEffect()** callback function and sets actual smoke effect.
 
-https://gist.github.com/Leghari-K/9ea0bbc75ddbeb1be276cfc6d689b6ec
+[Code, Smoke effect implementation](https://gist.github.com/Leghari-K/9ea0bbc75ddbeb1be276cfc6d689b6ec)
 
-[sdfdf](https://gist.github.com/Leghari-K/9ea0bbc75ddbeb1be276cfc6d689b6ec)
+(Code snippet, implementations for activate/deactivate functions. source: [SmokeCPPMain.cpp](https://github.com/Leghari-K/SmokeEffect/blob/main/Smoke/SmokeCPP/SmokeCPPMain.cpp) on GitHub)
 
-<script src="https://gist.github.com/Leghari-K/9ea0bbc75ddbeb1be276cfc6d689b6ec.js"></script>
+The code in **enableSmokeEffect** above sets the form color to desired smoke effect transparent grey color.
 
-[sdf](<script src="https://gist.github.com/Leghari-K/9ea0bbc75ddbeb1be276cfc6d689b6ec.js"></script>)
-
-(Image, Callback functions for activate/deactivate events. source: [SmokeCPPMain.cpp](https://github.com/Leghari-K/SmokeEffect/blob/main/Smoke/SmokeCPP/SmokeCPPMain.cpp) on GitHub)
-
-The code in **enableSmokeEffect** above sets the form color to desired smoke effect grey color displays a dialog and activates the form once the dialog is closed.
-
-The code in **disableSmokeEffect** sets the form color back to default.
+The code in **disableSmokeEffect** sets the form color & transparency back to default.
 
 
+[Button onClick](https://gist.github.com/Leghari-K/26fd290dbdf3501e4bc69c79e54b89e3)
 
-![Smoke effect button](https://github.com/Leghari-K/SmokeEffect/blob/main/images/smoke_effect_cpp_button.png)
+(Code, Button’s OnClick event to show a dialog. source: [SmokeCppMain.cpp](https://github.com/Leghari-K/SmokeEffect/blob/main/Smoke/SmokeCPP/SmokeCPPMain.cpp). Hosted on GitHub) 
 
-(Image, Button’s OnClick event to Deactivate() form. source: [SmokeCppMain.cpp](https://github.com/Leghari-K/SmokeEffect/blob/main/Smoke/SmokeCPP/SmokeCPPMain.cpp). Hosted on GitHub) 
+
 
 
 The steps above create the smoke effect in VCL forms, as shown below,
 
-![Smoke effect demo](https://github.com/Leghari-K/SmokeEffect/blob/main/images/smoke_effect_cpp.png)
+![Smoke effect in VCL](https://github.com/Leghari-K/SmokeEffect/blob/main/images/SmokeEffect_result.png)
 
 (Image: Smoke effect in RAD Studio, Windows VCL applications, Delphi / C++ Builder)
 
@@ -110,23 +105,16 @@ The steps above create the smoke effect in VCL forms, as shown below,
 
 To achieve the smoke effect in Delphi, the same steps apply as above in the C++ Builder example,
 
-    • Change the background color of the form underneath to grey when a dialog is on top of it.
-    • Change the background color of the form to default when a dialog is on top of it is closed.
+    • Dim the color of the form underneath as well as the form contents, to grey when a dialog appears is on top of it.
+    • Change the color, transparency, and appearance of the form to default when a dialog is on top of it is closed.
 
-* We call a method **disableSmokeEffect()** when **OnActivate** event occurs.
-* We call a method **enableSmokeEffect()** when **OnDeactivate()** event occurs.
+To test the smoke effect a **TButton** is created that simply calls the **enableSmokeEffect()** and **disableSmokeEffect()** functions.
 
 The Delphi/ObjectPascal code for these steps is as below.
 
-![Smoke effect Delphi](https://github.com/Leghari-K/SmokeEffect/blob/main/images/smoke_effect_Delphi_callbacks.png)
+[Smoke Effect implementation Delphi](https://gist.github.com/Leghari-K/ec97bac1ed0906b4a73ee43c666b3e3c)
 
-(Image, Callback functions for activate/deactivate events. source: [SmokeDelphi.pas](https://github.com/Leghari-K/SmokeEffect/blob/main/Smoke/SmokeDelphi.pas) Hosted on GitHub)
-
-To test the smoke effect a **TButton **is created that simply fires the **Deactivate()** event of the main TForm on the button’s **OnClick()** event. The Deactivate() event as shown above calls the  **enableSmokeEffect()** callback function and sets actual smoke effect colors.
-
-![Smoke effect delphi button](https://github.com/Leghari-K/SmokeEffect/blob/main/images/smoke_effect_delphi_button.png)
-
-(Image, Button’s OnClick event to Deactivate() form. source: [SmokeDelphi.pas](https://github.com/Leghari-K/SmokeEffect/blob/main/Smoke/SmokeDelphi.pas) Hosted on GitHub)
+(code, Some effect implementation in Delphi. source: [SmokeDelphi.pas](https://github.com/Leghari-K/SmokeEffect/blob/main/Smoke/SmokeDelphi.pas) Hosted on GitHub)
 
 
 # Summary
