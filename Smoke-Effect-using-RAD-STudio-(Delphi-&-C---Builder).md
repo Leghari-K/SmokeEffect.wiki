@@ -77,9 +77,13 @@ To test the smoke effect a TButton is created that simply calls the enableSmokeE
 
 If the activate/deactivate approach is used to test this functionality, we can still make the TButton to fire the **Deactivate()** event of the main TForm on the button’s **OnClick()** event. The Deactivate() event as shown above calls the **enableSmokeEffect()** callback function and sets actual smoke effect.
 
+https://gist.github.com/Leghari-K/9ea0bbc75ddbeb1be276cfc6d689b6ec
 
+[sdfdf](https://gist.github.com/Leghari-K/9ea0bbc75ddbeb1be276cfc6d689b6ec)
 
 <script src="https://gist.github.com/Leghari-K/9ea0bbc75ddbeb1be276cfc6d689b6ec.js"></script>
+
+[sdf](<script src="https://gist.github.com/Leghari-K/9ea0bbc75ddbeb1be276cfc6d689b6ec.js"></script>)
 
 (Image, Callback functions for activate/deactivate events. source: [SmokeCPPMain.cpp](https://github.com/Leghari-K/SmokeEffect/blob/main/Smoke/SmokeCPP/SmokeCPPMain.cpp) on GitHub)
 
