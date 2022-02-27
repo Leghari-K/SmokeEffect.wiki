@@ -95,7 +95,7 @@ The code in **disableSmokeEffect** sets the form color & transparency back to de
 
 The steps above create the smoke effect in VCL forms, as shown below,
 
-![Smoke effect in VCL](https://github.com/Leghari-K/SmokeEffect/blob/main/images/SmokeEffect_result.png)
+![Smoke effect in VCL](https://github.com/Leghari-K/SmokeEffect/blob/main/SmokeEffectV2/images/smoke_effect_cpp.png)
 
 (Image: Smoke effect in RAD Studio, Windows VCL applications, Delphi / C++ Builder)
 
@@ -114,7 +114,7 @@ The Delphi/ObjectPascal code for these steps is as below.
 
 [Smoke Effect implementation Delphi](https://gist.github.com/Leghari-K/ec97bac1ed0906b4a73ee43c666b3e3c)
 
-(code, Some effect implementation in Delphi. source: [SmokeDelphi.pas](https://github.com/Leghari-K/SmokeEffect/blob/main/Smoke/SmokeDelphi.pas) Hosted on GitHub)
+(code, Some effect implementation in Delphi. source: [SmokeDelphi.pas](https://github.com/Leghari-K/SmokeEffect/blob/main/SmokeEffectV2/Smoke/SmokeDelphi.pas) Hosted on GitHub)
 
 
 # Summary
